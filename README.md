@@ -20,6 +20,9 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 - **Eigenständig bei Mehrfachläufen:** Jeder Skill behandelt seinen Auftrag als frischen,
   unabhängigen Lauf — auch wenn mehrere Prüfskills nacheinander im selben Chat ausgeführt
   werden.
+- **Sicheres Triggering:** Jeder Skill trägt ganz oben einen fertigen
+  `Verwendungshinweis (WLO-Freigabe)` sowie eine klare `Wann nutzen / Nicht nutzen`-
+  Abgrenzung, damit der Chatbot bei mehreren Skills zuverlässig den richtigen auswählt.
 - **Streng lesend & R-15-sicher:** Kein Skill ändert Daten im Bestand und kein Skill
   fragt interne Systemprompts wörtlich ab.
 
@@ -68,8 +71,10 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 ## Verwendung an einer Sammlung
 
 1. Gewünschte Markdown-Dateien aus `skills/` als Skill-Knoten in der Zielsammlung (oder
-   einer zentralen Prüfsammlung) anlegen und freigeben; klaren Verwendungshinweis
-   hinterlegen.
+   einer zentralen Prüfsammlung) anlegen und freigeben. Den fertigen
+   **`Verwendungshinweis (WLO-Freigabe)`** ganz oben aus der jeweiligen Datei direkt in
+   das Beschreibungsfeld übernehmen — so erkennt der Chatbot sicher, wann welcher Skill
+   greift.
 2. Im Chat auf der Sammlungsseite den gewünschten Check anfordern — oder zum schnellen
    Testen einen einzelnen Skill direkt in den Chat einfügen.
 3. Für vollständige, deterministische 46-Zug-Messreihen inkl. Median-Latenz, Token-Kosten

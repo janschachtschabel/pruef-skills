@@ -34,6 +34,10 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 
 ![Aufruf und Arbeitsablauf der Prüfskills im Chat](docs/grafiken/03-aufruf-und-workflow.png)
 
+### 4. Wie der Prüf-Lotse Anfragen annimmt und weiterroutet
+
+![Routing des Prüf-Lotsen auf die 7 Spezial-Skills](docs/grafiken/04-pruef-lotse-routing.png)
+
 ## Enthaltene Skills (`skills/`)
 
 ### Technik, Steuerung & Qualitätssicherung (Admins & Redaktion)

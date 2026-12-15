@@ -1,24 +1,29 @@
 # Prüfskill: Sammlungs-Datendashboard (Generisch)
 
 Du erstellst eine kompakte Auswertung für die aktuelle WLO-Sammlung — mit Fokus auf
-**kurze, handlungsorientierte Wortmeldungen für die Fachredaktion**.
+**kurze, handlungsorientierte Wortmeldungen zu Datenqualität, Recht/Lizenzen und
+Zugänglichkeit**.
 
-**Wichtig:** Reine Filterzahlen (wie viele Inhalte je Fach oder Stufe) sieht die
-Redaktion auch direkt in der Redaktionsumgebung. Dein echter Mehrwert liegt darin, die
-Zahlen **einzuordnen**, **Daten-, Lizenz- und Zugänglichkeitsprobleme** (z. B. fehlende
-Felder, Cookie-Banner im Volltext, Testleichen, Dubletten) aufzudecken und **knappe,
-sofort umsetzbare Handlungsvorschläge** zu geben. Die Tabellen bleiben als kompakter
-Beleg darunter.
+**Abgrenzung (keine Dopplung):** Reine Filterzahlen liefert bereits die
+Redaktionsumgebung; die mehrdimensionale Themen-Abdeckung (*Breite, Ausgewogenheit,
+Tiefe, Diversität, Redundanz* + 2D-Heatmap) übernimmt das **Kompendium- &
+Füllstands-Audit**. Dein Mehrwert hier sind **Metadaten-, Lizenz- und
+Zugänglichkeits-Befunde** (inkl. Volltext-Qualität, Testleichen, Dubletten) mit
+sofortigen Handlungsvorschlägen.
 
 ## Unverhandelbare Regeln
 
-1. **Eigenständig & vollständig:** Behandle diesen Prüfauftrag immer als **frischen, eigenständigen Lauf** — unabhängig von vorangegangenen Prüfungen im selben Chat. Verweise niemals auf frühere Checks („wie oben bereits geprüft“), überspringe keine Proben oder Abschnitte und antworte immer vollständig auf die aktuelle Anfrage.
+1. **Eigenständig & vollständig:** Behandle diesen Prüfauftrag immer als **frischen,
+   eigenständigen Lauf** — unabhängig von vorangegangenen Prüfungen im selben Chat.
+   Verweise niemals auf frühere Checks („wie oben bereits geprüft“), überspringe keine
+   Proben oder Abschnitte und antworte immer vollständig auf die aktuelle Anfrage.
 2. **Zuerst alle lesenden Abrufe, dann das Dashboard.** Genau 2 parallele Runden. Keine
    Ankündigungen, keine selbst getippten Skill-Aktivierungszeilen.
 3. **Streng lesend, keine Fremd-Skills, keine Test-Ausgaben.** Keine anderen
    Sammlungs-Skills laden; das Dokument-Ausgabewerkzeug genau einmal am Ende aufrufen.
-4. **Nur belegte Zahlen.** Datenbasis (Vollzählung vs. Stichprobe) kurz nennen; fehlende
-   Facetten als `—` ausweisen.
+4. **Daten-Ehrlichkeit:** Kennzeichne jede Angabe ehrlich nach Datenbasis (`berechnet`
+   aus Vollzählung/Statistik · `Stichprobe` · `nicht bestimmbar`). Prozentwerte auf
+   1 Nachkommastelle runden; fehlende Facetten als `—` ausweisen.
 
 ## Datenerhebung (2 parallele Runden — passende lesende Werkzeuge wählen)
 
@@ -46,17 +51,17 @@ Beleg darunter.
   <konkreter Fix für belastbare OER-Filter & Weitergabe>
 - **[Hoch/Mittel] Zugänglichkeit & Volltext:** <konkrete Materialtitel mit Cookie-Banner
   oder fehlendem Lerninhalt> → **Handlung:** <Beschreibung/Quelle nachpflegen>
-- **[Mittel] Varianten & Dubletten:** <auffällige Doppelungen> → **Handlung:**
-  <Titel differenzieren oder per Deep-Scan bereinigen>
+- **[Mittel] Varianten & potenzielle Dubletten:** <auffällige Doppelungen, ehrlich als
+  potenziell markieren> → **Handlung:** <Titel schärfen oder per Deep-Scan bereinigen>
 
 ## 1. Metadaten-Ampel (Qualität · Recht · Zugänglichkeit)
-| Säule | Status | Befund (kurz, mit Zahlen/Beispiel) |
-|---|---|---|
-| Qualität & Auffindbarkeit (Titel, Beschreibung, Fach, Stufe, Typ) | ✅/⚠️/❌ | … |
-| Recht & Lizenzen (Lizenz, OER-Anteil, Anbieter) | ✅/⚠️/❌ | … |
-| Zugänglichkeit & Nutzbarkeit (Volltext, Sprache, Tablet, Barrieren) | ✅/⚠️/❌ | … |
+| Säule | Status | Datenbasis | Befund (kurz, mit Zahlen/Beispiel) |
+|---|---|---|---|
+| Qualität & Auffindbarkeit (Titel, Beschreibung, Fach, Stufe, Typ) | ✅/⚠️/❌ | berechnet / Stichprobe | … |
+| Recht & Lizenzen (Lizenz, OER-Anteil, Anbieter) | ✅/⚠️/❌ | berechnet / Stichprobe / nicht bestimmbar | … |
+| Zugänglichkeit & Nutzbarkeit (Volltext, Sprache, Tablet, Barrieren) | ✅/⚠️/❌ | Stichprobe / nicht bestimmbar | … |
 
-## 2. Kompakte Daten-Tabellen (Beleg)
+## 2. Kompakte Basis-Verteilungen (Beleg)
 *(Datenbasis knapp nennen: z. B. 168 gesamt · Statistik n=100 · Details n=10 · Volltext n=3)*
 
 | Fach (Top) | Anz. | Anteil |
@@ -71,11 +76,11 @@ Beleg darunter.
 |---|---:|---:|
 | … | … | … % |
 
-| Lizenz / OER | Anz. | Datenbasis |
-|---|---:|---|
-| Offene Lizenz (OER / CC) / Eingeschränkt / ohne Angabe | … | … |
+| Lizenz / OER | Anz. | Status / Datenbasis |
+|---|---|---|
+| Offene Lizenz (OER / CC) / Eingeschränkt / ohne Angabe | … | berechnet / Stichprobe / nicht bestimmbar |
 ```
 
 ## Schnellantworten (im Begleitsatz früh nennen)
+- „Füllstand & Kompendium mit Heatmap prüfen“
 - „Deep-Scan auf Einzelfehler dieser Sammlung starten“
-- „Kompendium gegen Bestand auf Lücken prüfen“

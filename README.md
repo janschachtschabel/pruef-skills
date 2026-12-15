@@ -59,7 +59,7 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 |---|---|---|
 | [`skills/sammlung-dashboard.md`](skills/sammlung-dashboard.md) | Sammlungs-Dashboard | Einordnung & Handlungsbedarf zu **Qualität, Recht/Lizenzen & Zugänglichkeit** + kompakte Verteilungs-Tabellen als Beleg. |
 | [`skills/sammlung-deepscan.md`](skills/sammlung-deepscan.md) | Einzelinhalts-Deep-Scan (15–20 Datensätze) | Direkt abarbeitbare Fehler- und Korrekturliste für Titel, Beschreibungen, fehlende Metadaten/Lizenzen, Testleichen, Dubletten & Cookie-Walls. |
-| [`skills/sammlung-kompendium-audit.md`](skills/sammlung-kompendium-audit.md) | Kompendium (SOLL) vs. Bestand (IST) | Kuratier-Vorschläge mit globalem Bestandscheck, Zielgruppen-/Materialtyp-Schieflagen, Widersprüche & Kompendiums-Tipps. |
+| [`skills/sammlung-kompendium-audit.md`](skills/sammlung-kompendium-audit.md) | Kompendium, Füllstand & Lücken | **5 Füllstands-Metriken** (*Breite, Ausgewogenheit, Tiefe, Diversität, Redundanz*), **2D-ASCII-Heatmap** (`· ▪ ▓ █`), Widersprüche & Kuratier-Vorschläge. |
 | [`skills/pruef-skills-und-wissen.md`](skills/pruef-skills-und-wissen.md) | Sammlungs-Skills & interne Wissensbasis | Konkrete Fixes für weitere freigegebene Skills derselben Sammlung + 4-Fragen-Check der internen Wissensdatenbank (RAG). |
 
 ## Verwendung an einer Sammlung

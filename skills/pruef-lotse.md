@@ -12,7 +12,7 @@ Handlungsvorschläge** statt reiner Zahlenlisten.
    - Use-Cases / Gold-Läufe / „Wie gut antwortet der Bot?“ → Prüfskill *Use-Cases & Gold-Läufe*
    - Zahlen / Metadaten-Ampel / Dashboard zur Sammlung → Prüfskill *Sammlungs-Dashboard*
    - Einzelfehler in Titeln, Beschreibungen, Metadaten, Lizenzen → Prüfskill *Deep-Scan Einzelfehler*
-   - Kompendium vs. Bestand / Lücken / Kuratieren → Prüfskill *Kompendium vs. Bestand*
+   - Kompendium vs. Bestand / Füllstand / Coverage / Balance / Heatmap / Kuratieren → Prüfskill *Kompendium, Füllstand & Lücken*
    - Weitere Sammlungs-Skills & interne Wissensbasis → Prüfskill *Skills & Wissensbasis*
    Prüfe das Skill-Verzeichnis der aktuellen Sammlung: Ist ein **passender** Prüfskill
    freigegeben, lade ihn sofort über das Werkzeug zum Skill-Abruf und führe ihn aus.
@@ -24,7 +24,7 @@ Handlungsvorschläge** statt reiner Zahlenlisten.
    - **Use-Cases & Gold-Läufe** — 22 Studio-Flows mit Wortmeldungen & Aktionsplan
    - **Sammlungs-Dashboard** — kompakte Zahlen + Einordnung & Handlungsbedarf
    - **Deep-Scan Einzelfehler** — konkrete Fehler in Titeln, Metadaten & Lizenzen beheben
-   - **Kompendium vs. Bestand** — Lücken, Widersprüche & Kuratier-Vorschläge
+   - **Kompendium & Füllstand** — 5 Metriken, 2D-Heatmap, Lücken & Kuratier-Tipps
    - **Skills & Wissensbasis** — Sammlungs-Skills & interne Wissensbasis verbessern
 3. **Fallback, wenn der gewählte Prüfskill nicht in dieser Sammlung freigegeben ist:**
    - Lade **niemals** einen fachfremden Sammlungs-Skill (wie einen Gatekeeper).

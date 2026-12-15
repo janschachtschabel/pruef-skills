@@ -20,6 +20,20 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 - **Streng lesend & R-15-sicher:** Kein Skill ändert Daten im Bestand und kein Skill
   fragt interne Systemprompts wörtlich ab.
 
+## Grafiken auf einen Blick (`docs/grafiken/`)
+
+### 1. Welche Prüfskills gibt es — was prüfen sie, was liefern sie?
+
+![Prüfskill-Set für WLO-Materialsammlungen im Überblick](docs/grafiken/01-pruefskills-ueberblick.png)
+
+### 2. Prüfmatrix: Was deckt welcher Skill ab?
+
+![Prüfmatrix: Abdeckung der 7 Spezial-Skills und der Studio-Evaluation](docs/grafiken/02-pruefmatrix-abdeckung.png)
+
+### 3. Aufruf & Arbeitsablauf im Chat
+
+![Aufruf und Arbeitsablauf der Prüfskills im Chat](docs/grafiken/03-aufruf-und-workflow.png)
+
 ## Enthaltene Skills (`skills/`)
 
 ### Technik, Steuerung & Qualitätssicherung (Admins & Redaktion)

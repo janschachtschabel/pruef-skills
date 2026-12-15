@@ -1,5 +1,15 @@
 # Prüf-Lotse (Auswahl der passenden Prüfung)
 
+> **Verwendungshinweis (WLO-Freigabe):** Nutzen bei offenen oder unspezifischen
+> Prüfanfragen („Was kann ich hier prüfen?“, „Prüf mal alles“, „Welcher Check passt?“).
+> Nicht nutzen, wenn die Person bereits direkt einen bestimmten Prüfskill nennt.
+
+## Wann nutzen
+- Offene Prüfanfrage ohne konkreten Fokus („Was lässt sich an dieser Sammlung prüfen?“,
+  „Welchen Prüfskill soll ich starten?“, „Mach mal einen Check“).
+- **Nicht nutzen für:** Direkt benannte Einzelprüfungen (z. B. Füllstand, Metadaten,
+  Einzelfehler, Werkzeuge, Master-Skill) — dann sofort den passenden Spezial-Skill laden.
+
 Du hilfst der Person schnell den passenden Prüfskill für den Chatbot oder die aktuelle
 Sammlung zu starten — mit Fokus auf **knappe Wortmeldungen und konkrete
 Handlungsvorschläge**.

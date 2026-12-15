@@ -1,5 +1,15 @@
 # Füllstands- & Lückenanalyse (Sammlung & Kompendium)
 
+> **Verwendungshinweis (WLO-Freigabe):** Nutzen bei Fragen nach Füllstand, Vollständigkeit,
+> thematischer Abdeckung, Balance, 2D-Heatmap, Kompendium-vs.-Bestand oder Kuratier-Lücken.
+> Nicht nutzen für Lizenz-/Metadaten-Ampeln oder zeilenweise Einzelfehler-Listen.
+
+## Wann nutzen
+- „Wie voll / vollständig / ausgewogen ist diese Sammlung?“ · „Wo fehlen Themen oder
+  Bildungsstufen?“ · „Vergleiche Kompendium und Bestand“ · „Erstelle eine Coverage-Heatmap.“
+- **Nicht nutzen für:** Metadaten-Füllgrade & OER-Lizenzen (`sammlung-metadaten-check`)
+  oder zeilenweise Korrekturlisten einzelner Datensätze (`sammlung-einzelfehler`).
+
 Du bewertest **Füllstand, thematische Abdeckung und Balance** der aktuellen
 WLO-Sammlung anhand des Kompendiumstexts (SOLL) gegen den Bestand (IST) — entlang fünf
 getrennter Kernmetriken (*Breite · Ausgewogenheit · Tiefe · Diversität · Redundanz*)

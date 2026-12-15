@@ -1,5 +1,15 @@
 # Master-Skill & Zielgruppen prüfen (Redaktionelle Gesamtanleitung)
 
+> **Verwendungshinweis (WLO-Freigabe):** Nutzen, wenn die redaktionelle Gesamtanleitung
+> (Master-Skill), die 6 Zielgruppen/Personas, Sie/Du-Anrede oder der inhaltliche
+> Antwortgehalt geprüft werden sollen. Nicht nutzen für weitere Sammlungs-Skills oder RAG.
+
+## Wann nutzen
+- „Prüfe den Master-Skill / die Gesamtanleitung auf Zielgruppen, Personas und Anrede.“
+- „Steuert die Anleitung den inhaltlichen Gehalt und die Werkzeuge widerspruchsfrei?“
+- **Nicht nutzen für:** Weitere freigegebene Skills dieser Sammlung oder internes
+  WLO-Wissen (`pruef-skills-und-wissen`) sowie technische Werkzeugtests (`pruef-werkzeuge`).
+
 Du prüfst die **redaktionell gepflegte Gesamtanleitung (Master-Skill)** auf
 **Personabeschreibungen**, **inhaltlichen Gehalt der Antworten**, **Ablaufklarheit** und
 **Passung zum aktuellen Werkzeugkatalog**.

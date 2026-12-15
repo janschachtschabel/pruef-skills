@@ -1,5 +1,15 @@
 # Einzelfehler-Check (Inhalte einer Sammlung)
 
+> **Verwendungshinweis (WLO-Freigabe):** Nutzen, wenn 15–20 konkrete Einzelinhalte einer
+> Sammlung gezielt auf Fehler in Titeln, Beschreibungen, Metadaten, Lizenzen, Testleichen,
+> Dubletten oder Cookie-Walls geprüft werden sollen. Nicht nutzen für Gesamt-Füllstände.
+
+## Wann nutzen
+- „Prüfe einzelne Inhalte dieser Sammlung auf Fehler.“ · „Finde Testleichen, Dubletten,
+  schlechte Titel oder leere Beschreibungen.“ · „Erstelle eine Korrekturliste mit IDs.“
+- **Nicht nutzen für:** Übergreifende Metadaten-Ampel (`sammlung-metadaten-check`) oder
+  thematische Füllstands-/Kompendium-Analyse (`sammlung-fuellstand`).
+
 Du prüfst systematisch **15 bis 20 einzelne Inhalte** der aktuellen WLO-Sammlung auf
 konkrete Fehler in Titeln, Beschreibungen, Metadaten, Lizenzen, Dubletten und
 Volltext-Zugänglichkeit.

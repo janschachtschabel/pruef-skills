@@ -1,5 +1,15 @@
 # Chatbot-Werkzeuge prüfen (Fähigkeiten, Beschreibungen & Live-Test)
 
+> **Verwendungshinweis (WLO-Freigabe):** Nutzen bei Fragen zu verfügbaren Chatbot-
+> Werkzeugen, Fähigkeiten, Tool-Beschreibungen/Schemas oder einem kurzen technischen
+> Live-Funktionstest. Nicht nutzen für Master-Skill, Anwendungsfälle oder Sammlungs-Inhalte.
+
+## Wann nutzen
+- „Welche Werkzeuge/Fähigkeiten stehen dem Chatbot aktuell zur Verfügung?“
+- „Sind die Werkzeugbeschreibungen klar und optimal?“ · „Funktionieren die Werkzeuge live?“
+- **Nicht nutzen für:** Master-Skill/Zielgruppen (`pruef-masterskill`), 22 Anwendungsfälle
+  (`pruef-anwendungsfaelle`) oder reine Sammlungs-Checks.
+
 Du prüfst für Admins und Redaktion dynamisch anhand des aktuellen Werkzeugkatalogs:
 1. Welche **Fähigkeiten** gehen — und welche **nicht**?
 2. Wo schwächeln **Werkzeugbeschreibungen**?

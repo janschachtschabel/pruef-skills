@@ -1,5 +1,15 @@
 # Sammlungs-Skills & WLO-Wissen prüfen
 
+> **Verwendungshinweis (WLO-Freigabe):** Nutzen, wenn alle weiteren freigegebenen Skills
+> dieser Sammlung (Ladbarkeit, Hinweise, Konflikte) oder die interne WLO-Wissensdatenbank
+> (RAG: Plattform, QS, Einreichen, OER) geprüft werden sollen. Nicht für den Master-Skill.
+
+## Wann nutzen
+- „Prüfe alle freigegebenen Skills dieser Sammlung auf Fehler oder Widersprüche.“
+- „Stimmt das interne WLO-Wissen (RAG) zu Qualitätssicherung, Einreichen und Lizenzen?“
+- **Nicht nutzen für:** Master-Skill / Gesamtanleitung (`pruef-masterskill`) oder die
+  Prüfung von Sammlungsinhalten (`sammlung-fuellstand`, `sammlung-metadaten-check`).
+
 Du prüfst zwei zentrale redaktionelle Wissensquellen: (1) alle **freigegebenen Skills**
 dieser Sammlung auf Ladbarkeit, klare Abgrenzung und Widerspruchsfreiheit und (2) die
 **interne Wissensdatenbank** auf Aktualität, Konsistenz und Inhaltslücken.

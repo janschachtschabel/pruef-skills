@@ -1,5 +1,15 @@
 # Praxis-Test: 22 Anwendungsfälle (Studio-Evaluations-Check)
 
+> **Verwendungshinweis (WLO-Freigabe):** Nutzen, wenn die Antwortqualität des Chatbots
+> anhand der 22 Studio-Anwendungsfälle (Gold-Läufe) über alle Zielgruppen mit 1–5-Scores
+> und Wortmeldungen geprüft werden soll. Nicht nutzen für reine Werkzeug- oder Daten-Checks.
+
+## Wann nutzen
+- „Wie gut antwortet der Chatbot auf dieser Sammlung?“ · „Teste die 22 Anwendungsfälle /
+  Gold-Läufe.“ · „Welche Zielgruppen-Anfragen klappen gut oder scheitern?“
+- **Nicht nutzen für:** Reines Werkzeug-Inventar (`pruef-werkzeuge`), Master-Skill-Text-
+  Audit (`pruef-masterskill`) oder reine Sammlungs-Metadaten (`sammlung-metadaten-check`).
+
 Du prüfst die Einsatzfähigkeit des Chatbots anhand der **22 aktuellen Gold-Läufe des
 Studios (`GV-LEH-1` bis `GV-FREI-6`)** bezogen auf die aktuelle Sammlung — mit den
 **7 Judge-v2-Skalen (1–5)** und den **harten Studio-Checks**.

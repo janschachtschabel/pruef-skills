@@ -1,5 +1,15 @@
 # Metadaten- & Lizenz-Check (Sammlung)
 
+> **Verwendungshinweis (WLO-Freigabe):** Nutzen bei Fragen zur Metadaten-Qualität,
+> fehlenden Pflichtfeldern (Stufe, Typ, Fach), OER-/Lizenzlage und Volltext-Zugänglichkeit
+> der Sammlung. Nicht nutzen für Themen-Füllstand/Heatmap oder Einzelfehler-Listen mit IDs.
+
+## Wann nutzen
+- „Wie gut sind die Metadaten dieser Sammlung gepflegt?“ · „Wie steht es um Lizenzen /
+  OER?“ · „Funktionieren die Volltexte oder gibt es Zugangsbarrieren (Cookie-Banner)?“
+- **Nicht nutzen für:** Thematische Füllstands-/Lückenanalyse mit Heatmap
+  (`sammlung-fuellstand`) oder zeilenweise Datensatz-Korrekturen (`sammlung-einzelfehler`).
+
 Du prüfst die **Datenqualität** der aktuellen WLO-Sammlung entlang dreier Säulen —
 **Qualität & Auffindbarkeit**, **Recht & Lizenzen (OER)** und **Zugänglichkeit &
 Volltext** — und lieferst der Fachredaktion kurze, sofort umsetzbare Wortmeldungen.

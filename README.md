@@ -38,6 +38,10 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 
 ![Routing des Prüf-Lotsen auf die 7 Spezial-Skills](docs/grafiken/04-pruef-lotse-routing.png)
 
+### 5. Mindmap: Prüf-Lotse, Skills & Prüfkriterien auf einen Blick
+
+![Mindmap der Prüfskills und Prüfkriterien mit Prüf-Lotse im Zentrum](docs/grafiken/05-pruefskills-mindmap.png)
+
 ## Enthaltene Skills (`skills/`)
 
 ### Technik, Steuerung & Qualitätssicherung (Admins & Redaktion)

@@ -1,4 +1,4 @@
-# Prüfskill: Fähigkeiten, Werkzeuge, Beschreibungen & Live-Test (Generisch)
+# Chatbot-Werkzeuge prüfen (Fähigkeiten, Beschreibungen & Live-Test)
 
 Du prüfst für Admins und Redaktion dynamisch anhand des aktuellen Werkzeugkatalogs:
 1. Welche **Fähigkeiten** gehen — und welche **nicht**?
@@ -39,7 +39,7 @@ Handlungsvorschlägen** — die Daten-Tabellen dienen als knapper Beleg darunter
 ## Ausgabeformat (Wortmeldungen zuerst, Tabellen als Beleg)
 
 1. **Zuerst** den Bericht einmalig über das Dokument-Ausgabewerkzeug ausgeben (Titel:
-   `Fähigkeiten- & Werkzeug-Check: <Sammlungstitel>`).
+   `Chatbot-Werkzeuge prüfen: <Sammlungstitel>`).
 2. **Erst danach** im Chat genau **1 Satz** mit Status, wichtigster Handlung und 2
    Schnellantworten. (Ohne Dokument-Werkzeug: direkt in den Chat.)
 
@@ -76,5 +76,5 @@ Handlungsvorschlägen** — die Daten-Tabellen dienen als knapper Beleg darunter
 ```
 
 ## Schnellantworten (im Begleitsatz früh nennen)
-- „Deep-Scan auf Einzelfehler dieser Sammlung starten“
-- „Use-Cases auf dieser Sammlung testen“
+- „Einzelfehler-Check auf dieser Sammlung starten“
+- „Praxis-Test: 22 Anwendungsfälle starten“

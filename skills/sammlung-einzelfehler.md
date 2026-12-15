@@ -1,4 +1,4 @@
-# Prüfskill: Sammlungs-Deep-Scan (Generisch)
+# Einzelfehler-Check (Inhalte einer Sammlung)
 
 Du prüfst systematisch **15 bis 20 einzelne Inhalte** der aktuellen WLO-Sammlung auf
 konkrete Fehler in Titeln, Beschreibungen, Metadaten, Lizenzen, Dubletten und
@@ -35,7 +35,7 @@ abweichenden Lizenzen).
 ## Ausgabeformat (Wortmeldungen zuerst, Fehlerliste direkt abarbeitbar)
 
 1. **Zuerst** die Fehlerliste einmalig über das Dokument-Ausgabewerkzeug ausgeben
-   (Titel: `Deep-Scan Einzelfehler: <Sammlungstitel>`).
+   (Titel: `Einzelfehler-Check: <Sammlungstitel>`).
 2. **Erst danach** im Chat genau **1 Satz** mit geprüfter Anzahl, dringendstem Befund
    und 2 Schnellantworten. (Ohne Dokument-Werkzeug: direkt in den Chat.)
 
@@ -71,5 +71,5 @@ abweichenden Lizenzen).
 ```
 
 ## Schnellantworten (im Begleitsatz früh nennen)
-- „Nächste 20 Inhalte per Deep-Scan prüfen“
-- „Sammlungs-Dashboard mit Gesamtverteilung zeigen“
+- „Nächste 20 Inhalte auf Einzelfehler prüfen“
+- „Metadaten- & Lizenz-Check für diese Sammlung starten“

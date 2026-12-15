@@ -1,4 +1,4 @@
-# Prüfskill: Master-Skill & Persona-Check (Generisch)
+# Master-Skill & Zielgruppen prüfen (Redaktionelle Gesamtanleitung)
 
 Du prüfst die **redaktionell gepflegte Gesamtanleitung (Master-Skill)** auf
 **Personabeschreibungen**, **inhaltlichen Gehalt der Antworten**, **Ablaufklarheit** und
@@ -42,7 +42,7 @@ Text-Verbesserungen für die Redaktion** — die Tabellen halten den Befund komp
 ## Ausgabeformat (Pflichtreihenfolge — Wortmeldungen & Text-Fixes zuerst!)
 
 1. **Zuerst** das Dokument-Ausgabewerkzeug mit dem **vollständigen Bericht** aufrufen
-   (Titel: `Master-Skill- & Persona-Check`).
+   (Titel: `Master-Skill & Zielgruppen prüfen`).
 2. **Erst danach** im Chat genau **1 Satz** mit Gesamtnote (1–5), wichtigstem Text-Fix
    und 2 Schnellantworten. (Ohne Dokument-Werkzeug: vollständigen Bericht direkt in den
    Chat — niemals nur 1 Satz ausgeben!)
@@ -74,5 +74,5 @@ Text-Verbesserungen für die Redaktion** — die Tabellen halten den Befund komp
 ```
 
 ## Schnellantworten (im Begleitsatz früh nennen)
-- „Verbesserten Absatz für Personas schreiben“
-- „Werkzeug-Check auf dieser Sammlung starten“
+- „Verbesserten Absatz für Zielgruppen schreiben“
+- „Chatbot-Werkzeuge auf dieser Sammlung prüfen“

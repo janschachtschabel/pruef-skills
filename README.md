@@ -6,6 +6,9 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 
 ## Leitprinzipien
 
+- **Niederschwellig & trennscharf:** Jeder Skill beantwortet genau eine klare Frage —
+  ohne Dopplungen zwischen *Füllstands- & Lückenanalyse*, *Metadaten- & Lizenz-Check*
+  und *Einzelfehler-Check*.
 - **Werkzeugnamen-frei (generisch):** Die Skills enthalten keine fest verdrahteten
   Werkzeug- oder UI-Modul-Namen. Der Chatbot wählt zur Laufzeit dynamisch die passenden
   lesenden Werkzeuge aus seinem aktuellen Katalog und meldet die real vorgefundenen Namen
@@ -13,7 +16,7 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 - **Wortmeldungen & Handlungsvorschläge zuerst:** Reine Filterzahlen liefert bereits die
   Redaktionsumgebung. Jeder Bericht startet daher mit kurzen Stichpunkt-Wortmeldungen und
   konkreten Handlungsvorschlägen (*Problem → Handlung → Effekt*); kompakte Tabellen
-  folgen als Beleg darunter.
+  und Heatmaps folgen als Beleg darunter.
 - **Eigenständig bei Mehrfachläufen:** Jeder Skill behandelt seinen Auftrag als frischen,
   unabhängigen Lauf — auch wenn mehrere Prüfskills nacheinander im selben Chat ausgeführt
   werden.
@@ -44,23 +47,23 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 
 ## Enthaltene Skills (`skills/`)
 
+### Sammlung, Inhalte & WLO-Wissen (Fachredaktion)
+
+| Skill | Die eine Frage | Wichtigster Output |
+|---|---|---|
+| [`skills/sammlung-fuellstand.md`](skills/sammlung-fuellstand.md) **Füllstands- & Lückenanalyse** | *Wie voll & ausgewogen ist die Sammlung — und wo fehlen Themen?* | **5 Füllstands-Metriken** (*Breite, Ausgewogenheit, Tiefe, Diversität, Redundanz*), **2D-ASCII-Heatmap** (`· ▪ ▓ █`), Kompendium-Widersprüche & fertige Kuratier-Suchen. |
+| [`skills/sammlung-metadaten-check.md`](skills/sammlung-metadaten-check.md) **Metadaten- & Lizenz-Check** | *Wie gut sind Metadaten, Lizenzen (OER) und Volltexte gepflegt?* | **Metadaten-Ampel** (*Qualität · Recht/Lizenzen · Zugänglichkeit/Volltext*), Feld-Füllgrade mit Datenbasis & Datenhygiene-Alarm. |
+| [`skills/sammlung-einzelfehler.md`](skills/sammlung-einzelfehler.md) **Einzelfehler-Check (Inhalte)** | *Welche konkreten Datensätze haben Fehler?* | Direkt abarbeitbare Korrekturliste für 15–20 Einzelinhalte (Titel, Beschreibungen, fehlende Lizenzen, Testleichen, Dubletten & Cookie-Walls). |
+| [`skills/pruef-skills-und-wissen.md`](skills/pruef-skills-und-wissen.md) **Sammlungs-Skills & WLO-Wissen** | *Sind die Skills der Sammlung widerspruchsfrei und ist das WLO-Wissen aktuell?* | Konkrete Fixes für weitere freigegebene Skills derselben Sammlung + 4-Fragen-Check der internen Wissensdatenbank (RAG). |
+
 ### Technik, Steuerung & Qualitätssicherung (Admins & Redaktion)
 
-| Skill | Fokus | Wichtigster Output |
+| Skill | Die eine Frage | Wichtigster Output |
 |---|---|---|
-| [`skills/pruef-lotse.md`](skills/pruef-lotse.md) | Einstiegs-Skill / Auswahl | Auswahlfeld für den passenden Prüfskill; Fallback-Kurzprüfung, falls der Spezial-Skill noch nicht freigegeben ist. |
-| [`skills/pruef-werkzeuge.md`](skills/pruef-werkzeuge.md) | Fähigkeiten, Beschreibungen & Live-Test | Wortmeldungen & Handlungen, Fähigkeiten-Matrix (verfügbar vs. nicht verfügbar), Optimierungen für Werkzeugbeschreibungen. |
-| [`skills/pruef-masterskill.md`](skills/pruef-masterskill.md) | Master-Skill & Personas | Direkt übernehmbare Text-Verbesserungen für die aktive redaktionelle Gesamtanleitung, alle 6 Zielgruppen & Antwortgehalt. |
-| [`skills/pruef-usecases.md`](skills/pruef-usecases.md) | 22 Studio-Gold-Läufe (`GV-LEH-1` – `GV-FREI-6`) | Wortmeldungen & Handlungshebel je Cluster, Zielgruppe×Anwendungsfall-Matrix (1–5), Cluster-Scores & harte Kriterien. |
-
-### Sammlung, Inhalte & Wissensbasis (Fachredaktion)
-
-| Skill | Fokus | Wichtigster Output |
-|---|---|---|
-| [`skills/sammlung-dashboard.md`](skills/sammlung-dashboard.md) | Sammlungs-Dashboard | Einordnung & Handlungsbedarf zu **Qualität, Recht/Lizenzen & Zugänglichkeit** + kompakte Verteilungs-Tabellen als Beleg. |
-| [`skills/sammlung-deepscan.md`](skills/sammlung-deepscan.md) | Einzelinhalts-Deep-Scan (15–20 Datensätze) | Direkt abarbeitbare Fehler- und Korrekturliste für Titel, Beschreibungen, fehlende Metadaten/Lizenzen, Testleichen, Dubletten & Cookie-Walls. |
-| [`skills/sammlung-kompendium-audit.md`](skills/sammlung-kompendium-audit.md) | Kompendium, Füllstand & Lücken | **5 Füllstands-Metriken** (*Breite, Ausgewogenheit, Tiefe, Diversität, Redundanz*), **2D-ASCII-Heatmap** (`· ▪ ▓ █`), Widersprüche & Kuratier-Vorschläge. |
-| [`skills/pruef-skills-und-wissen.md`](skills/pruef-skills-und-wissen.md) | Sammlungs-Skills & interne Wissensbasis | Konkrete Fixes für weitere freigegebene Skills derselben Sammlung + 4-Fragen-Check der internen Wissensdatenbank (RAG). |
+| [`skills/pruef-lotse.md`](skills/pruef-lotse.md) **Prüf-Lotse (Auswahl)** | *Welche Prüfung passt zu meinem Anliegen?* | Direkt-Routing oder 7-Punkte-Auswahlfeld; sicherer 5-Punkt-Fallback, falls ein Spezial-Skill noch fehlt. |
+| [`skills/pruef-werkzeuge.md`](skills/pruef-werkzeuge.md) **Chatbot-Werkzeuge prüfen** | *Welche Werkzeuge sind aktiv, gut beschrieben und funktionsfähig?* | Wortmeldungen & Handlungen, Fähigkeiten-Matrix (verfügbar vs. nicht verfügbar), Optimierungen für Tool-Beschreibungen. |
+| [`skills/pruef-masterskill.md`](skills/pruef-masterskill.md) **Master-Skill & Zielgruppen** | *Steuert die Anleitung alle 6 Zielgruppen, Anrede und Antworttiefe sauber?* | Direkt übernehmbare Text-Verbesserungen für die aktive Gesamtanleitung, alle 6 Zielgruppen & Antwortgehalt. |
+| [`skills/pruef-anwendungsfaelle.md`](skills/pruef-anwendungsfaelle.md) **Praxis-Test: 22 Anwendungsfälle** | *Wie gut meistert der Chatbot typische Nutzeranfragen auf dieser Sammlung?* | Wortmeldungen & Handlungshebel je Cluster, Zielgruppe×Anwendungsfall-Matrix (1–5), Cluster-Scores & harte Kriterien. |
 
 ## Verwendung an einer Sammlung
 

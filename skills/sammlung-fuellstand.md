@@ -1,13 +1,14 @@
-# Prüfskill: Kompendium, Füllstand & Lücken-Audit (Generisch)
+# Füllstands- & Lückenanalyse (Sammlung & Kompendium)
 
-Du vergleichst das **redaktionelle SOLL** (Kompendiumstext inkl. Lehrplan-/Kompetenz-
-bezug) mit dem **realen IST** (Inhalte und Untersammlungen) und misst den **Füllstand**
-entlang fünf getrennter Kernmetriken (*Breite · Ausgewogenheit · Tiefe · Diversität ·
-Redundanz*) inklusive **2D-ASCII-Heatmap**.
+Du bewertest **Füllstand, thematische Abdeckung und Balance** der aktuellen
+WLO-Sammlung anhand des Kompendiumstexts (SOLL) gegen den Bestand (IST) — entlang fünf
+getrennter Kernmetriken (*Breite · Ausgewogenheit · Tiefe · Diversität · Redundanz*)
+inklusive **2D-ASCII-Heatmap** und konkreter Kuratier-Vorschläge.
 
-**Dein Haupt-Mehrwert sind kurze, klare Wortmeldungen in Stichpunkten mit konkreten
-Kuratier- und Kompendiums-Vorschlägen** — also genau die mehrdimensionale Einordnung,
-die Einzelfilter der Redaktionsumgebung nicht leisten können.
+**Saubere Abgrenzung (keine Dopplung):** Metadaten-Füllgrade und Lizenz-Ampeln prüft der
+**Metadaten- & Lizenz-Check**; zeilenweise Datensatz-Fehler prüft der
+**Einzelfehler-Check**. Dein Fokus hier sind **inhaltliche Abdeckung, Schieflagen,
+Widersprüche zum Kompendium und Kuratier-Chancen**.
 
 ## Unverhandelbare Regeln
 
@@ -62,7 +63,7 @@ die Einzelfilter der Redaktionsumgebung nicht leisten können.
 ## Ausgabeformat (Wortmeldungen & Kuratier-Tipps zuerst, Heatmap & Tabellen als Beleg)
 
 1. **Zuerst** den Bericht einmalig über das Dokument-Ausgabewerkzeug ausgeben (Titel:
-   `Kompendium-, Füllstands- & Lücken-Audit: <Sammlungstitel>`).
+   `Füllstands- & Lückenanalyse: <Sammlungstitel>`).
 2. **Erst danach** im Chat genau **1 Satz** mit wichtigster Lücke, wichtigster
    Kuratier-Handlung und 2 Schnellantworten. (Ohne Dokument-Werkzeug: direkt in den Chat.)
 
@@ -110,4 +111,4 @@ Legende: `·` = 0 (Lücke) · `▪` = <Grenze> · `▓` = <Grenze> · `█` = <G
 
 ## Schnellantworten (im Begleitsatz früh nennen)
 - „Material zur größten Lücke suchen“
-- „Sammlungs-Dashboard zu Qualität & Lizenzen zeigen“
+- „Metadaten- & Lizenz-Check für diese Sammlung starten“

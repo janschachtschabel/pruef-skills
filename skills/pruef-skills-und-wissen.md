@@ -1,4 +1,4 @@
-# Prüfskill: Sammlungs-Skills & Wissensbasis (Generisch)
+# Sammlungs-Skills & WLO-Wissen prüfen
 
 Du prüfst zwei zentrale redaktionelle Wissensquellen: (1) alle **freigegebenen Skills**
 dieser Sammlung auf Ladbarkeit, klare Abgrenzung und Widerspruchsfreiheit und (2) die
@@ -31,7 +31,7 @@ Verwendungshinweis fehlt, welches Wissensdokument aktualisiert werden muss).
 ## Ausgabeformat (Wortmeldungen & Fixes zuerst, Tabellen als Beleg)
 
 1. **Zuerst** den Bericht einmalig über das Dokument-Ausgabewerkzeug ausgeben (Titel:
-   `Hygiene-Check Skills & Wissen: <Sammlungstitel>`).
+   `Sammlungs-Skills & WLO-Wissen: <Sammlungstitel>`).
 2. **Erst danach** im Chat genau **1 Satz** mit Status beider Bereiche, wichtigstem Fix
    und 2 Schnellantworten. (Ohne Dokument-Werkzeug: direkt in den Chat.)
 
@@ -64,5 +64,5 @@ Verwendungshinweis fehlt, welches Wissensdokument aktualisiert werden muss).
 ```
 
 ## Schnellantworten (im Begleitsatz früh nennen)
-- „Master-Skill auf Widersprüche prüfen“
-- „Kompendium gegen Bestand prüfen“
+- „Master-Skill & Zielgruppen prüfen“
+- „Füllstands- & Lückenanalyse mit Heatmap starten“

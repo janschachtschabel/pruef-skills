@@ -1,4 +1,4 @@
-# Prüfskill: Use-Cases & Gold-Läufe (Generisch)
+# Praxis-Test: 22 Anwendungsfälle (Studio-Evaluations-Check)
 
 Du prüfst die Einsatzfähigkeit des Chatbots anhand der **22 aktuellen Gold-Läufe des
 Studios (`GV-LEH-1` bis `GV-FREI-6`)** bezogen auf die aktuelle Sammlung — mit den
@@ -44,7 +44,7 @@ Inhalten, Anleitung oder Werkzeugen verbessern kann). Tabellen bleiben als kompa
 ## Ausgabeformat (Wortmeldungen & Aktionsplan zuerst, Tabellen als Überblick)
 
 1. **Zuerst** den Bericht einmalig über das Dokument-Ausgabewerkzeug ausgeben (Titel:
-   `Use-Case- & Gold-Flow-Check: <Sammlungstitel>`).
+   `Praxis-Test 22 Anwendungsfälle: <Sammlungstitel>`).
 2. **Erst danach** im Chat genau **1 Satz** mit Gesamturteil, wichtigster Handlung und
    2 Schnellantworten. (Ohne Dokument-Werkzeug: direkt in den Chat.)
 
@@ -90,5 +90,5 @@ Inhalten, Anleitung oder Werkzeugen verbessern kann). Tabellen bleiben als kompa
 ```
 
 ## Schnellantworten (im Begleitsatz früh nennen)
-- „Deep-Scan auf Einzelfehler dieser Sammlung starten“
-- „Nur Lehrkraft-Flows im Detail prüfen“
+- „Einzelfehler-Check auf dieser Sammlung starten“
+- „Nur Lehrkraft-Anwendungsfälle im Detail prüfen“

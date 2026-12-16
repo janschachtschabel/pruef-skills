@@ -68,15 +68,18 @@ Widersprüche zum Kompendium und Kuratier-Chancen**.
 - **Redundanz:** nur bei echten Duplikat-/Ähnlichkeitsdaten `berechnet`, sonst
   `nicht bestimmbar`.
 - **Coverage-Matrix (NIEMALS als Codeblock / ASCII-Block!):**
-  Stelle die Matrix immer als **echte Markdown-Tabelle** mit farbigen Ampel-Symbolen und
-  konkreten Zahlen dar — so wird sie im Inhaltsrahmen gestochen scharf gerendert:
-  - **Ampel-Skala je Zelle:** `⬜ 0` (Lücke) · `🟨 <niedrig>` (dünn) · `🟩 <mittel>`
-    (solide) · `🟦 <hoch>` (stark). Grenzen dynamisch je Bestand in der Legende nennen.
+  Stelle die Matrix immer als **echte Markdown-Tabelle** mit klarer Ampel-Skala dar —
+  so wird sie im Inhaltsrahmen gestochen scharf gerendert:
+  - **Ampel-Skala:** `🔴 Lücke` (0) · `🟡 dünn` · `🟢 gut gefüllt` · `🔵 Schwerpunkt`.
+    Grenzen dynamisch je Bestand in der Legende nennen (und exakt einhalten!).
   - **2D-Fall** (z. B. `Bildungsstufe × Subthema`, bis max. 8–10 Spalten): Zeilen =
-    Stufen/Themenzweige, Spalten = Subthemen/Materialtypen, Zellen = Ampel + Zahl.
-  - **1D-Fall** (wenn nur Themenzweige/Unterordner vorliegen): Tabelle mit
-    `Themenzweig | Direkt | Gesamt (rekursiv) | Füllstand | Einordnung` (z. B. `🟨 3`,
-    `🟦 23`).
+    Stufen/Themenzweige, Spalten = Subthemen/Materialtypen, Zellen = Farbe + Zahl
+    (`🔴 0`, `🟡 2`, `🟢 6`, `🔵 14`).
+  - **1D-Fall** (wenn nur Themenzweige/Unterordner vorliegen): **keine doppelten
+    Zahlenspalten!** Genau diese 4 Spalten:
+    `Themenzweig | Inhalte (direkt / gesamt) | Füllstand | Einordnung` — in `Füllstand`
+    steht **nur Farbe + Klartext** (`🔴 Lücke`, `🟡 dünn`, `🟢 gut gefüllt`,
+    `🔵 Schwerpunkt`), **niemals** die Zahl ein zweites Mal!
   - Bei sehr großen Matrizen (> 10 Spalten oder > 18 Zeilen) auf die auffälligsten
     Zeilen/Spalten verdichten und nennen, wie viele ausgeblendet wurden.
 
@@ -111,14 +114,14 @@ Widersprüche zum Kompendium und Kuratier-Chancen**.
 | Redundanz | <Befund oder „—“> | nicht bestimmbar / berechnet | … |
 
 ## 2. Coverage-Matrix (Ampel-Tabelle): <Dim A> × <Dim B>
-*(Beispiel 2D — bei 1D entsprechend `Themenzweig | Direkt | Rekursiv | Füllstand | Einordnung`)*
+*(2D-Fall: Farbe + Zahl je Zelle · 1D-Fall: `Themenzweig | Inhalte (direkt / gesamt) | Füllstand | Einordnung` mit Farbe + Klartext ohne doppelte Zahl)*
 
 | Kategorie | <Spalte 1> | <Spalte 2> | <Spalte 3> | <Spalte 4> |
 |---|---|---|---|---|
-| <Zeile 1> | 🟦 12 | ⬜ 0 | 🟩 5 | 🟨 1 |
-| <Zeile 2> | 🟨 2 | 🟩 4 | 🟦 11 | ⬜ 0 |
+| <Zeile 1> | 🔵 12 | 🔴 0 | 🟢 5 | 🟡 1 |
+| <Zeile 2> | 🟡 2 | 🟢 4 | 🔵 11 | 🔴 0 |
 
-*Legende: ⬜ 0 (Lücke) · 🟨 <Grenze> (dünn) · 🟩 <Grenze> (solide) · 🟦 <Grenze> (stark).*
+*Legende: 🔴 0 (Lücke) · 🟡 <Grenze> (dünn) · 🟢 <Grenze> (gut gefüllt) · 🔵 <Grenze> (Schwerpunkt).*
 *(2–3 Sätze zu den wichtigsten Mustern — nicht jede Zelle einzeln kommentieren.)*
 
 ## 3. Priorisierte Lücken & Widersprüche (Beleg)

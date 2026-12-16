@@ -70,16 +70,22 @@ Widersprüche zum Kompendium und Kuratier-Chancen**.
 - **Coverage-Matrix (NIEMALS als Codeblock / ASCII-Block!):**
   Stelle die Matrix immer als **echte Markdown-Tabelle** mit klarer Ampel-Skala dar —
   so wird sie im Inhaltsrahmen gestochen scharf gerendert:
-  - **Ampel-Skala:** `🔴 Lücke` (0) · `🟡 dünn` · `🟢 gut gefüllt` · `🔵 Schwerpunkt`.
-    Grenzen dynamisch je Bestand in der Legende nennen (und exakt einhalten!).
-  - **2D-Fall** (z. B. `Bildungsstufe × Subthema`, bis max. 8–10 Spalten): Zeilen =
-    Stufen/Themenzweige, Spalten = Subthemen/Materialtypen, Zellen = Farbe + Zahl
-    (`🔴 0`, `🟡 2`, `🟢 6`, `🔵 14`).
-  - **1D-Fall** (wenn nur Themenzweige/Unterordner vorliegen): **keine doppelten
-    Zahlenspalten!** Genau diese 4 Spalten:
-    `Themenzweig | Inhalte (direkt / gesamt) | Füllstand | Einordnung` — in `Füllstand`
-    steht **nur Farbe + Klartext** (`🔴 Lücke`, `🟡 dünn`, `🟢 gut gefüllt`,
-    `🔵 Schwerpunkt`), **niemals** die Zahl ein zweites Mal!
+  - **Zwei Perspektiven auf Füllstand sauber verbinden:**
+    1. **Mit Kompendiumstext (Standard — SOLL-vs.-IST-Abdeckung):** Die **Zeilen** sind
+       die **Kernthemen / Lehrplan-Abschnitte aus dem Kompendiumstext (SOLL)** — nicht
+       nur die schon vorhandenen Unterordner! Nur so tauchen echte inhaltliche Lücken
+       sofort als `🔴 Lücke` in der Matrix auf. Spalten:
+       `Kompendium-Thema (SOLL) | Bestand (IST: Anzahl/Ordner) | Abdeckung | Einordnung`
+       *(oder 2D: `Kompendium-Thema × Bildungsstufe/Materialtyp`)*.
+    2. **Ohne Kompendiumstext (Rückfall — reine Bestandsverteilung):** Zeilen =
+       vorhandene Themenzweige/Unterordner:
+       `Themenzweig | Inhalte (direkt / gesamt) | Füllstand | Einordnung` (ehrlich
+       markieren: *ohne SOLL-Kompendium*).
+  - **Ampel-Skala:** `🔴 Lücke` (0 / fehlt trotz Kompendium) · `🟡 dünn` (nur
+    Teil-Abdeckung / wenige Inhalte) · `🟢 gut abgedeckt` (solide belegt) ·
+    `🔵 Schwerpunkt` (sehr viele Inhalte). Grenzen dynamisch in der Legende nennen und
+    **exakt einhalten** — im 1D-Fall in der Spalte `Abdeckung`/`Füllstand` **nur Farbe +
+    Klartext**, niemals die Zahl ein zweites Mal!
   - Bei sehr großen Matrizen (> 10 Spalten oder > 18 Zeilen) auf die auffälligsten
     Zeilen/Spalten verdichten und nennen, wie viele ausgeblendet wurden.
 
@@ -113,16 +119,18 @@ Widersprüche zum Kompendium und Kuratier-Chancen**.
 | Diversität | <Anzahl Formate/Stufen, Dominanz> | qualitativ beurteilt | … |
 | Redundanz | <Befund oder „—“> | nicht bestimmbar / berechnet | … |
 
-## 2. Coverage-Matrix (Ampel-Tabelle): <Dim A> × <Dim B>
-*(2D-Fall: Farbe + Zahl je Zelle · 1D-Fall: `Themenzweig | Inhalte (direkt / gesamt) | Füllstand | Einordnung` mit Farbe + Klartext ohne doppelte Zahl)*
+## 2. Abdeckungs- & Füllstands-Matrix (SOLL Kompendium vs. IST Bestand)
+*(Standard mit Kompendium: Zeilen = Kernthemen aus dem Kompendium, damit `🔴 Lücke` sofort sichtbar wird. Ohne Kompendium: vorhandene Themenzweige. Keine doppelten Zahlenspalten!)*
 
-| Kategorie | <Spalte 1> | <Spalte 2> | <Spalte 3> | <Spalte 4> |
-|---|---|---|---|---|
-| <Zeile 1> | 🔵 12 | 🔴 0 | 🟢 5 | 🟡 1 |
-| <Zeile 2> | 🟡 2 | 🟢 4 | 🔵 11 | 🔴 0 |
+| Kompendium-Thema (SOLL) | Bestand (IST) | Abdeckung | Einordnung |
+|---|---|---|---|
+| <Thema aus Kompendium 1> | 4 direkt / 132 gesamt | 🔵 Schwerpunkt | Viele Unterzweige, gut abgedeckt |
+| <Thema aus Kompendium 2> | 10 Inhalte | 🟢 gut abgedeckt | Solider Grundbestand |
+| <Thema aus Kompendium 3> | 2 Inhalte | 🟡 dünn | Nur Teilaspekte vorhanden |
+| <Thema aus Kompendium 4> | 0 Inhalte | 🔴 Lücke | Im Kompendium genannt, fehlt im Bestand |
 
-*Legende: 🔴 0 (Lücke) · 🟡 <Grenze> (dünn) · 🟢 <Grenze> (gut gefüllt) · 🔵 <Grenze> (Schwerpunkt).*
-*(2–3 Sätze zu den wichtigsten Mustern — nicht jede Zelle einzeln kommentieren.)*
+*Legende: 🔴 Lücke (0 / fehlt) · 🟡 dünn (<Grenze>) · 🟢 gut abgedeckt (<Grenze>) · 🔵 Schwerpunkt (<Grenze>).*
+*(2–3 Sätze zu den wichtigsten Mustern — nicht jede Zeile einzeln wiederholen.)*
 
 ## 3. Priorisierte Lücken & Widersprüche (Beleg)
 | Prio | Lücke / Widerspruch | Konkreter Beleg (SOLL vs. IST) | Im Gesamtbestand? |

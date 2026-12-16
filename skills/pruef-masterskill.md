@@ -49,13 +49,14 @@ Text-Verbesserungen für die Redaktion** — die Tabellen halten den Befund komp
 - **P7 Passung zu Werkzeugen & Oberfläche:** Keine Verweise auf nicht verfügbare
   Werkzeuge oder veraltete Schnellantwort-Regeln; aktive UI-Module berücksichtigt?
 
-## Ausgabeformat (Pflichtreihenfolge — Wortmeldungen & Text-Fixes zuerst!)
+## Ausgabeformat (Pflicht: im Inhaltsrahmen ausgeben!)
 
-1. **Zuerst** das Dokument-Ausgabewerkzeug mit dem **vollständigen Bericht** aufrufen
-   (Titel: `Master-Skill & Zielgruppen prüfen`).
+1. **Zuerst den vollständigen Bericht im Inhaltsrahmen** über das Dokument-Ausgabewerkzeug
+   aufrufen (Titel: `Master-Skill & Zielgruppen prüfen`). Alle Übersichten als **echte
+   Markdown-Tabellen** (keine Codeblöcke).
 2. **Erst danach** im Chat genau **1 Satz** mit Gesamtnote (1–5), wichtigstem Text-Fix
-   und 2 Schnellantworten. (Ohne Dokument-Werkzeug: vollständigen Bericht direkt in den
-   Chat — niemals nur 1 Satz ausgeben!)
+   und 2 Schnellantworten. (Ohne Dokument-Werkzeug: vollständigen Bericht direkt im Chat
+   — niemals nur 1 Satz ausgeben!)
 
 ```markdown
 ## Wortmeldungen & direkt übernehmbare Verbesserungen

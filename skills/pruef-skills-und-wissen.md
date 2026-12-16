@@ -33,17 +33,20 @@ Verwendungshinweis fehlt, welches Wissensdokument aktualisiert werden muss).
 - **Runde 1:** Skill-Verzeichnis der Sammlung lesen; interne Wissensdatenbank mit 4
   Standardfragen prüfen (*Plattform & Trägerschaft*, *Qualitätssicherung*, *Einreichen &
   Fehlermeldung*, *OER & Lizenzen*).
-- **Runde 2:** Bis zu **6 freigegebene Skills** dieser Sammlung laden und prüfen auf:
+- **Runde 2:** **Alle** freigegebenen Skills dieser Sammlung laden und prüfen (nur bei
+  sehr vielen Skills erst nach Erreichen des Budgets stoppen und ungeprüfte nennen) auf:
   Ladbarkeit, Eindeutigkeit des Verwendungshinweises (wann laden / wann *nicht*),
   interne Widersprüche (z. B. Skalen, fehlende Querverweise, Umgang mit großen
   Sammlungen) und Konflikte zwischen Skills.
 
-## Ausgabeformat (Wortmeldungen & Fixes zuerst, Tabellen als Beleg)
+## Ausgabeformat (Pflicht: im Inhaltsrahmen ausgeben!)
 
-1. **Zuerst** den Bericht einmalig über das Dokument-Ausgabewerkzeug ausgeben (Titel:
-   `Sammlungs-Skills & WLO-Wissen: <Sammlungstitel>`).
+1. **Zuerst den vollständigen Bericht im Inhaltsrahmen** über das Dokument-Ausgabewerkzeug
+   ausgeben (Titel: `Sammlungs-Skills & WLO-Wissen: <Sammlungstitel>`). Alle Übersichten
+   als **echte Markdown-Tabellen** (keine Codeblöcke).
 2. **Erst danach** im Chat genau **1 Satz** mit Status beider Bereiche, wichtigstem Fix
-   und 2 Schnellantworten. (Ohne Dokument-Werkzeug: direkt in den Chat.)
+   und 2 Schnellantworten. (Ohne Dokument-Werkzeug: vollständigen Bericht direkt im Chat
+   — niemals nur 1 Satz ausgeben!)
 
 ```markdown
 ## Wortmeldungen & sofortige Verbesserungen
@@ -75,4 +78,4 @@ Verwendungshinweis fehlt, welches Wissensdokument aktualisiert werden muss).
 
 ## Schnellantworten (im Begleitsatz früh nennen)
 - „Master-Skill & Zielgruppen prüfen“
-- „Füllstands- & Lückenanalyse mit Heatmap starten“
+- „Füllstands- & Lückenanalyse mit Matrix starten“

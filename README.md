@@ -54,9 +54,9 @@ Chatbots und der Sammlung selbst, ohne Änderungen am Chatbot-Code.
 
 | Skill | Die eine Frage | Wichtigster Output |
 |---|---|---|
-| [`skills/sammlung-fuellstand.md`](skills/sammlung-fuellstand.md) **Füllstands- & Lückenanalyse** | *Wie voll & ausgewogen ist die Sammlung — und wo fehlen Themen?* | **5 Füllstands-Metriken** (*Breite, Ausgewogenheit, Tiefe, Diversität, Redundanz*), **2D-ASCII-Heatmap** (`· ▪ ▓ █`), Kompendium-Widersprüche & fertige Kuratier-Suchen. |
+| [`skills/sammlung-fuellstand.md`](skills/sammlung-fuellstand.md) **Füllstands- & Lückenanalyse** | *Wie voll & ausgewogen ist die Sammlung — und wo fehlen Themen?* | **5 Füllstands-Metriken** (*Breite, Ausgewogenheit, Tiefe, Diversität, Redundanz*), **farbige Ampel-Coverage-Matrix** (`⬜ 🟨 🟩 🟦`), Kompendium-Widersprüche & Kuratier-Suchen. |
 | [`skills/sammlung-metadaten-check.md`](skills/sammlung-metadaten-check.md) **Metadaten- & Lizenz-Check** | *Wie gut sind Metadaten, Lizenzen (OER) und Volltexte gepflegt?* | **Metadaten-Ampel** (*Qualität · Recht/Lizenzen · Zugänglichkeit/Volltext*), Feld-Füllgrade mit Datenbasis & Datenhygiene-Alarm. |
-| [`skills/sammlung-einzelfehler.md`](skills/sammlung-einzelfehler.md) **Einzelfehler-Check (Inhalte)** | *Welche konkreten Datensätze haben Fehler?* | Direkt abarbeitbare Korrekturliste für 15–20 Einzelinhalte (Titel, Beschreibungen, fehlende Lizenzen, Testleichen, Dubletten & Cookie-Walls). |
+| [`skills/sammlung-einzelfehler.md`](skills/sammlung-einzelfehler.md) **Einzelfehler-Check (Inhalte)** | *Welche konkreten Datensätze haben Fehler?* | Direkt abarbeitbare Korrekturliste über möglichst **alle Inhalte** der Sammlung (Titel, Beschreibungen, fehlende Lizenzen, Testleichen, Dubletten & Cookie-Walls). |
 | [`skills/pruef-skills-und-wissen.md`](skills/pruef-skills-und-wissen.md) **Sammlungs-Skills & WLO-Wissen** | *Sind die Skills der Sammlung widerspruchsfrei und ist das WLO-Wissen aktuell?* | Konkrete Fixes für weitere freigegebene Skills derselben Sammlung + 4-Fragen-Check der internen Wissensdatenbank (RAG). |
 
 ### Technik, Steuerung & Qualitätssicherung (Admins & Redaktion)

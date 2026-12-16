@@ -46,12 +46,14 @@ Handlungsvorschlägen** — die Daten-Tabellen dienen als knapper Beleg darunter
   Cookie-Banner!), 1 Vokabular-Abruf — optional 1 kurze Leseprobe an einem rein lesenden
   fremden Info-Werkzeug.
 
-## Ausgabeformat (Wortmeldungen zuerst, Tabellen als Beleg)
+## Ausgabeformat (Pflicht: im Inhaltsrahmen ausgeben!)
 
-1. **Zuerst** den Bericht einmalig über das Dokument-Ausgabewerkzeug ausgeben (Titel:
-   `Chatbot-Werkzeuge prüfen: <Sammlungstitel>`).
+1. **Zuerst den vollständigen Bericht im Inhaltsrahmen** über das Dokument-Ausgabewerkzeug
+   ausgeben (Titel: `Chatbot-Werkzeuge prüfen: <Sammlungstitel>`). Alle Übersichten als
+   **echte Markdown-Tabellen** (keine Codeblöcke).
 2. **Erst danach** im Chat genau **1 Satz** mit Status, wichtigster Handlung und 2
-   Schnellantworten. (Ohne Dokument-Werkzeug: direkt in den Chat.)
+   Schnellantworten. (Ohne Dokument-Werkzeug: vollständigen Bericht direkt im Chat —
+   niemals nur 1 Satz ausgeben!)
 
 ```markdown
 ## Wortmeldungen & sofortige Handlungsvorschläge

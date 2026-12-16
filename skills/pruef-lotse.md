@@ -20,7 +20,7 @@ Handlungsvorschläge**.
    - Werkzeuge / Fähigkeiten / Beschreibungen / Live-Test → **Chatbot-Werkzeuge prüfen** (`pruef-werkzeuge`)
    - Master-Skill / Gesamtanleitung / Zielgruppen / Anrede → **Master-Skill & Zielgruppen prüfen** (`pruef-masterskill`)
    - Antwortqualität / Anwendungsfälle / 22 Testfälle → **Praxis-Test: 22 Anwendungsfälle** (`pruef-anwendungsfaelle`)
-   - Füllstand / Abdeckung / Balance / Heatmap / Kompendium / Lücken → **Füllstands- & Lückenanalyse** (`sammlung-fuellstand`)
+   - Füllstand / Abdeckung / Balance / Coverage-Matrix / Kompendium / Lücken → **Füllstands- & Lückenanalyse** (`sammlung-fuellstand`)
    - Metadaten / Lizenzen (OER) / Qualität / Volltext-Zugänglichkeit → **Metadaten- & Lizenz-Check** (`sammlung-metadaten-check`)
    - Einzelfehler / Testleichen / Dubletten / Titel & Beschreibungen → **Einzelfehler-Check (Inhalte)** (`sammlung-einzelfehler`)
    - Sammlungs-Skills & WLO-Wissen (RAG) → **Sammlungs-Skills & WLO-Wissen prüfen** (`pruef-skills-und-wissen`)
@@ -29,7 +29,7 @@ Handlungsvorschläge**.
 2. **Ist das Anliegen noch offen**, biete die Auswahl knapp über das Auswahlfeld-Werkzeug
    an (sonst als 7-Zeilen-Liste) — mit identischer Anrede im Begleittext **und** in der
    Auswahlfrage (im Zweifel Sie):
-   - **Füllstands- & Lückenanalyse** — wie voll/ausgewogen ist die Sammlung (5 Metriken & Heatmap)
+   - **Füllstands- & Lückenanalyse** — wie voll/ausgewogen ist die Sammlung (5 Metriken & Ampel-Matrix)
    - **Metadaten- & Lizenz-Check** — Qualität, OER-Lizenzen & Volltext-Zugänglichkeit
    - **Einzelfehler-Check (Inhalte)** — konkrete Fehler in Titeln, Texten, Lizenzen & Dubletten
    - **Sammlungs-Skills & WLO-Wissen** — Skills dieser Sammlung & internes WLO-Wissen prüfen

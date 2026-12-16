@@ -51,12 +51,14 @@ Inhalten, Anleitung oder Werkzeugen verbessern kann). Tabellen bleiben als kompa
 
 *(Bei ausdrücklichem Fokus auf ein Cluster oder einen einzelnen Flow nur diesen vertiefen.)*
 
-## Ausgabeformat (Wortmeldungen & Aktionsplan zuerst, Tabellen als Überblick)
+## Ausgabeformat (Pflicht: im Inhaltsrahmen ausgeben!)
 
-1. **Zuerst** den Bericht einmalig über das Dokument-Ausgabewerkzeug ausgeben (Titel:
-   `Praxis-Test 22 Anwendungsfälle: <Sammlungstitel>`).
+1. **Zuerst den vollständigen Bericht im Inhaltsrahmen** über das Dokument-Ausgabewerkzeug
+   ausgeben (Titel: `Praxis-Test 22 Anwendungsfälle: <Sammlungstitel>`). Alle Matrizen
+   und Übersichten als **echte Markdown-Tabellen** (keine Codeblöcke).
 2. **Erst danach** im Chat genau **1 Satz** mit Gesamturteil, wichtigster Handlung und
-   2 Schnellantworten. (Ohne Dokument-Werkzeug: direkt in den Chat.)
+   2 Schnellantworten. (Ohne Dokument-Werkzeug: vollständigen Bericht direkt im Chat —
+   niemals nur 1 Satz ausgeben!)
 
 ```markdown
 ## Wortmeldungen & wichtigste Handlungsvorschläge
